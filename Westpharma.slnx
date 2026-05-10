@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Westpharma.API/Westpharma.API.csproj" />
+  <Project Path="Westpharma.Application/Westpharma.Application.csproj" />
+  <Project Path="Westpharma.Domain/Westpharma.Domain.csproj" />
+  <Project Path="Westpharma.Infrastructure/Westpharma.Infrastructure.csproj" />
+</Solution>

@@ -1,0 +1,15 @@
+D:\Project3\westpharmaapi\Westpharma.Application\obj\Debug\net10.0\Westpharma.Application.csproj.AssemblyReference.cache
+D:\Project3\westpharmaapi\Westpharma.Application\obj\Debug\net10.0\Westpharma.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project3\westpharmaapi\Westpharma.Application\obj\Debug\net10.0\Westpharma.Application.AssemblyInfoInputs.cache
+D:\Project3\westpharmaapi\Westpharma.Application\obj\Debug\net10.0\Westpharma.Application.AssemblyInfo.cs
+D:\Project3\westpharmaapi\Westpharma.Application\obj\Debug\net10.0\Westpharma.Application.csproj.CoreCompileInputs.cache
+D:\Project3\westpharmaapi\Westpharma.Application\bin\Debug\net10.0\Westpharma.Application.deps.json
+D:\Project3\westpharmaapi\Westpharma.Application\bin\Debug\net10.0\Westpharma.Application.dll
+D:\Project3\westpharmaapi\Westpharma.Application\bin\Debug\net10.0\Westpharma.Application.pdb
+D:\Project3\westpharmaapi\Westpharma.Application\bin\Debug\net10.0\Westpharma.Domain.dll
+D:\Project3\westpharmaapi\Westpharma.Application\bin\Debug\net10.0\Westpharma.Domain.pdb
+D:\Project3\westpharmaapi\Westpharma.Application\obj\Debug\net10.0\Westphar.C47D62C8.Up2Date
+D:\Project3\westpharmaapi\Westpharma.Application\obj\Debug\net10.0\Westpharma.Application.dll
+D:\Project3\westpharmaapi\Westpharma.Application\obj\Debug\net10.0\refint\Westpharma.Application.dll
+D:\Project3\westpharmaapi\Westpharma.Application\obj\Debug\net10.0\Westpharma.Application.pdb
+D:\Project3\westpharmaapi\Westpharma.Application\obj\Debug\net10.0\ref\Westpharma.Application.dll

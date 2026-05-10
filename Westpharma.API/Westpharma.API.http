@@ -1,0 +1,6 @@
+@Westpharma.API_HostAddress = http://localhost:5239
+
+GET {{Westpharma.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
